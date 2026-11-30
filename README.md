@@ -9,5 +9,6 @@ Small, fidgety front-end effects. One folder each, zero dependencies, open `inde
 | [弹弹乐 · avatar-fling](./avatar-fling/) | 拽住聊天头像拉成果冻，松手弹回或弹弓甩飞，带小球物理和冒回动画 · [在线玩](https://zziying.github.io/fidgets/avatar-fling/) |
 | [河豚 · avatar-puff](./avatar-puff/) | 长按自己的头像分几口气鼓成两倍大，再长按像撒气的气球乱窜缩没、原位冒回 · [在线玩](https://zziying.github.io/fidgets/avatar-puff/) |
 | [哒哒哒 · bubble-gun](./bubble-gun/) | 把一条气泡拆成字机关枪射对方头像，打中的字掉一地还能拖 · [在线玩](https://zziying.github.io/fidgets/bubble-gun/) |
+| [亲亲捏脸 · avatar-kiss](./avatar-kiss/) | 对方的头像伸手把你拽过去，亲一口再捏脸；狂点按钮能挣开，长按立刻松手，结果回传 · [在线玩](https://zziying.github.io/fidgets/avatar-kiss/) |
 
 MIT
